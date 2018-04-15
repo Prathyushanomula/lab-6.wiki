@@ -10,6 +10,6 @@ Class ID: 35
 
 Deploy your project(part/whole) on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform or Microsoft Azure, play store and share the link in the wiki page.
 
-Video link: 
+Video link: ![](https://github.com/Prathyushanomula/lab-6/blob/master/documentation/video.mp4)
 
 In this part of the project, we used google tensor flow , where the camera detects the object and displays the result.
